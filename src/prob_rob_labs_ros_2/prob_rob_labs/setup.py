@@ -34,6 +34,7 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
+            'mcl_node = mcl_node.mcl_node:main',
             'ekf_filter = ekf_filter.ekf_filter:main',
             'ekf_measurement = ekf_measurement.ekf_measurement:main',
             'ekf_localization = ekf_localization.ekf_localization:main',
